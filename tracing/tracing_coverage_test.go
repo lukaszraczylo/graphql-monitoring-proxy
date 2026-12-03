@@ -15,7 +15,8 @@ import (
 
 // TestNewTracing_NilContext covers the nil context early-return branch (line 34-36).
 func TestNewTracing_NilContext_ReturnsError(t *testing.T) {
-	_, err := NewTracing(nil, "localhost:4317") //nolint:staticcheck // SA1012: intentional nil to test the error branch
+	//lint:ignore SA1012 nil is the case under test
+	_, err := NewTracing(nil, "localhost:4317")
 	require.Error(t, err)
 	assert.Contains(t, err.Error(), "context cannot be nil")
 }
