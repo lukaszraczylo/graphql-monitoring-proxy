@@ -10,12 +10,12 @@ require (
 	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/avast/retry-go/v5 v5.1.1
 	github.com/goccy/go-json v0.12.0
-	github.com/gofiber/contrib/v3/websocket v1.3.1
+	github.com/gofiber/contrib/v3/websocket v1.3.2
 	github.com/gofiber/fiber/v3 v3.7.0
 	github.com/gofrs/flock v0.13.2
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/uuid v1.6.0
-	github.com/gookit/goutil v0.9.0
+	github.com/gookit/goutil v0.10.0
 	github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4
 	github.com/graphql-go/graphql v0.8.1
 	github.com/jackc/pgx/v5 v5.13.0
@@ -66,7 +66,7 @@ require (
 	go.opentelemetry.io/proto/otlp v1.11.1 // indirect
 	go.uber.org/atomic v1.12.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
