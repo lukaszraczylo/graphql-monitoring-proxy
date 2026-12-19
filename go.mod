@@ -1,8 +1,6 @@
 module github.com/lukaszraczylo/graphql-monitoring-proxy
 
-go 1.27.0
-
-toolchain go1.27.5
+go 1.26.0
 
 require (
 	github.com/MicahParks/keyfunc/v3 v3.9.2
@@ -35,7 +33,7 @@ require (
 )
 
 require (
-	github.com/MicahParks/jwkset v0.13.0 // indirect
+	github.com/MicahParks/jwkset v0.11.4 // indirect
 	github.com/avast/retry-go/v4 v4.7.0 // indirect
 	github.com/cenkalti/backoff/v7 v7.0.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
